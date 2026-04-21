@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+markdown
+openai
+pydantic
+python-dotenv
+pymupdf
+requests

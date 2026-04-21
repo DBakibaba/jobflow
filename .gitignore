@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Env
+.env
+.venv/
+.codex
+
+# Data + outputs
+/data/postings/*.pdf
+/data/resume/*.pdf
+/data/resume/*.json
+/data/jobs/*.json
+/data/uploads/*
+!/data/uploads/.gitkeep
+/reports/*.md
+!/reports/.gitkeep
+
+# OS
+.DS_Store
